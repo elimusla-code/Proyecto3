@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor de Tareas Simple PROYECTO3</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Gestor de Tareas (JSONPlaceholder)</h1>
+
+    <!-- Mensajes -->
+    <div id="mensaje" class="mensaje"></div>
+    <div id="loading" class="loading">Cargando tareas... se queda aqui1</div>
+
+    <!-- Lista de tareas -->
+    <section>
+      <h2>Lista de tareas</h2>
+      <ul id="lista-tareas" class="lista-tareas">
+        <!-- Aquí se insertan las tareas con JS -->
+      </ul>
+    </section>
+
+    <!-- Formulario para nueva tarea -->
+    <section>
+      <h2>Agregar nueva tarea</h2>
+      <form id="form-tarea">
+        <div class="campo">
+          <label for="titulo">Título de la tarea</label>
+          <input type="text" id="titulo" name="titulo" required>
+        </div>
+
+        <div class="campo checkbox">
+          <label for="completada">
+            <input type="checkbox" id="completada" name="completada">
+            ¿Completada?
+          </label>
+        </div>
+
+        <button type="submit">Agregar Tarea</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="sript.js"></script>
+</body>
+</html>
